@@ -1,0 +1,15 @@
+{
+  "Nickname": "Hillgrund Accord",
+  "Visibility": "Visible",
+  "OneLineDescription": "Restore the Hillgrund dialogue conditions and tomb lighting.",
+  "LongDescription": "AI-generated compatibility patcher for Skyrim Special Edition. Restore the Hillgrund dialogue conditions and tomb lighting. See the README for required sources and conflict handling.",
+  "TargetedReleases": [
+    "SkyrimSE"
+  ],
+  "RequiredMods": [
+    "Skyrim.esm",
+    "Unofficial Skyrim Special Edition Patch.esp",
+    "HillgrundSurvivor.esp",
+    "Lux - Water for ENB patch.esp"
+  ]
+}
